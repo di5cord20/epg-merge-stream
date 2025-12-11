@@ -1,0 +1,22 @@
+{
+  "Canada.xml.gz": [
+    {
+      "iptv": "GlobalTorontoHD(GLOBAL)(CIIIDT).ca",
+      "gracenote": "44792"
+    },
+    {
+      "iptv": "CTVTorontoHD(CTV)(CFTODT).ca",
+      "gracenote": "44784"
+    }
+  ],
+  "UnitedKingdom.xml.gz": [
+    {
+      "iptv": "BBC_One(BBC)(BBCONE).uk",
+      "gracenote": "52001"
+    },
+    {
+      "iptv": "ITV(ITV)(ITV1).uk",
+      "gracenote": "52010"
+    }
+  ]
+}
